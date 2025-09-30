@@ -1,0 +1,22 @@
+.container {
+    display: grid;
+   grid-template-areas:  
+        "box1 box1 box1 box1"
+        "box2 box3 box3 box4"
+        "box5 box3 box3 box6"
+        "box5 box7 box7 box7"
+        "box8 box8 box8 box9";
+        grid-template-rows: 100px 100px 100px 100px 100px;
+        text-align: center;
+    gap: 10px;
+    
+}
+.box1 { grid-area: box1; background-color: lightcoral; }
+.box2 { grid-area: box2; background-color: lightblue; } 
+.box3 { grid-area: box3; background-color: lightgreen; }
+.box4 { grid-area: box4; background-color: lightyellow; }
+.box5 { grid-area: box5; background-color: lightpink; }
+.box6 { grid-area: box6; background-color: lightgray; }
+.box7 { grid-area: box7; background-color: lightcyan; }
+.box8 { grid-area: box8; background-color: blueviolet; }
+.box9 { grid-area: box9; background-color: lightsalmon; }
